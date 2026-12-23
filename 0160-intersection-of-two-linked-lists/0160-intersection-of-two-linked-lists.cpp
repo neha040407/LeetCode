@@ -12,32 +12,22 @@ public:
         ListNode *temp1, *temp2;
         temp1 = headA;
         temp2 = headB;
-        int change1 = 0 , change2 = 0;
 
         while(temp1 != temp2){
-            if(temp1 -> next == NULL){
+            if(temp1 == NULL){
                 temp1 = headB;
-                change1 = 1;
             }
             else{
                 temp1 = temp1 -> next;
             }
 
-            if(temp2 -> next == NULL){
+            if(temp2 == NULL){
                 temp2 = headA;
-                change2 = 1;
             }
             else{
                 temp2 = temp2 -> next;
             }
 
-            if(temp1 == temp2){
-                break;
-            }
-
-            if((change2 = 1 && temp1 -> next == NULL) && (change1 = 1 && temp2 -> next == NULL)){
-                return NULL;
-            }
         }
 
         return temp1;
